@@ -2,7 +2,7 @@
 
 **Approved direction** — One product. One campaign.
 
-The Product Launch Sprint gives the founder of a physical-product brand one creative brief they can hand to their creator, photographer, and designer. The campaign demonstrates that handoff with a fictional felt cable roll. Open [the landing-page walkthrough](index.html) in a browser to see the product reference, creator frame, static ad, and product-page hero together.
+The Product Launch Sprint gives the founder of a physical-product brand one creative brief they can hand to their creator, photographer, and designer. The campaign demonstrates that handoff with a fictional felt cable roll. Open [the landing-page walkthrough](sample.html) in a browser to see the product reference, creator frame, static ad, and product-page hero together.
 
 ## Creative brief
 
@@ -157,7 +157,39 @@ Produce in 9:16 at the stated cut length. Keep the first frame and all overlays 
 
 ## Landing-page copy and walkthrough
 
-The [local landing page](index.html) contains the complete visitor-facing draft. The first screen pairs **One product. One campaign.** with the offer and shows the four sample panels in reading order. The problem and desired outcome follow the sample. The offer lists the deliverables, the process explains how the sprint works, the FAQ handles objections, and the final CTA leads to the inquiry preview. The sample panels wrap into two rows on phones and one column on the narrowest screens.
+The [local landing page](sample.html) contains the complete visitor-facing draft. The first screen pairs **One product. One campaign.** with the offer and shows the four sample panels in reading order. The problem and desired outcome follow the sample. The offer lists the deliverables, the process explains how the sprint works, the FAQ handles objections, and the final CTA leads to the inquiry preview. The sample panels wrap into two rows on phones and one column on the narrowest screens.
+
+### Visitor-facing copy
+
+**One product. One campaign.** Give every launch asset the same reason to buy. Get the positioning, creator scripts, product shot briefs, ads, and landing-page copy for one physical product launch. **Request a launch brief.**
+
+**Sample campaign / Felt cable roll.** Fictional product concept. Three loops give each cable a visible place. Pick out the cable in one continuous shot. Freeze the moment the cable is easy to spot. Carry the same promise onto the product page.
+
+**The ad made a promise. The page has to keep it.** Your creator opens with a product demo. The ad leads with a different benefit. The landing page starts with a list of specs. Now you’re rewriting the campaign while your team is trying to ship it.
+
+Give your creator, designer, and photographer one brief they can each put to work. Decide what the customer should understand, what the product can show, and which parts of the story belong in each format.
+
+**A brief your team can produce from.** One sprint covers one product and one launch. Hand each collaborator the copy, references, and production notes they need.
+
+- **Positioning and visual direction.** A single customer promise and the message, product details, and design choices every asset shares.
+- **Creator and product production.** Three creator scripts with shot lists, plus three photo briefs for studio, in-use, and campaign images.
+- **Paid, on-site, and organic copy.** Five hooks, three static and three video ad concepts, a landing page, and seven social posts.
+- **Production and testing notes.** Generation prompts, an asset checklist, and a starting hypothesis for each ad.
+
+**How the sprint works**
+
+1. **Share the launch.** Send the product, target launch window, and any brand assets or claims your team has already approved.
+2. **Approve one direction.** Review the creative routes. Choose the promise and the product moment that will carry it.
+3. **Pass the campaign to your team.** Use the scripts, copy, shot briefs, and production order to assign the work.
+
+**Before you start**
+
+- **Can we use the brand and photos we already have?** Yes. Share your brand guide, product references, and approved copy. We use them as the source for the campaign.
+- **Can our creators and designers take it from there?** Yes. The handoff gives them the actual scripts, shot directions, copy, and approved references for each piece.
+- **What if our product is still a prototype?** Share the latest product images and flag any details that may change. We’ll use those details to define what creative can move forward.
+- **What does the sprint cost, and how long does it take?** Tell us what you’re launching and when. We’ll confirm scope, price, and timing before work begins.
+
+**Request a launch brief.** Tell us what you’re launching and when you want it out.
 
 **Case proof placeholder for production.** Insert an approved example of work with customer permission and a source for any result stated. The placeholder belongs between the process and FAQ. Until that approval, the fictional sample is the work demonstration and the public layout can omit the proof block.
 
